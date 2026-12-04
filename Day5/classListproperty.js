@@ -26,7 +26,7 @@ classList.add() // to add new classes
 // : 
 // DOMTokenList
 
-classList.reove() //to remove classes 
+classList.remove() //to remove classes 
 
 classList.contains() // to check if class exists
 
